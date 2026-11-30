@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BRANCH: docs/organize-by-stage
+  BRANCH: docs/v7.1-update
 
 jobs:
   check:
