@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BRANCH: docs/v7.1-update
+  BRANCH: docs/upgrade-from-v6
 
 jobs:
   check:
